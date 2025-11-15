@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr" class="dark">
+<head>
+    <meta charset="UTF-TAMAM">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhantaa - Kişisel Site</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    
+    <script>
+        // Tailwind dark mode ayarı
+        tailwind.config = {
+            darkMode: 'class', // 'media' veya 'class'
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Ekstra stil, pürüzsüz kaydırma ve font ayarı */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Basit bir gradient animasyonu */
+        .animated-gradient {
+            background-size: 200% 200%;
+            animation: gradient-animation 10s ease infinite;
+        }
+        @keyframes gradient-animation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 antialiased">
+
+    <!-- Ana İçerik Alanı -->
+    <div class="container mx-auto max-w-4xl px-6 py-12 md:py-20">
+
+        <!-- Başlık ve Tanıtım -->
+        <header class="text-center mb-16">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4">
+                Rhantaa
+            </h1>
+            <p class="text-xl md:text-2xl text-purple-300 font-medium animated-gradient bg-clip-text text-transparent bg-gradient-to-r from-purple-400 via-pink-500 to-red-500">
+                Yazılım Geliştirici & GIF Yaratıcısı
+            </p>
+            <p class="text-gray-400 mt-4 max-w-lg mx-auto">
+                Merhaba! Ben Rhantaa. Yazılım dünyasını keşfetmeyi ve yaratıcı içerikler üretmeyi seviyorum. Bu site GIPHY macera için ilk adımım.
+            </p>
+        </header>
+
+        <!-- Ana Bölümler -->
+        <main>
+            <!-- Beceriler Bölümü -->
+            <section class="mb-16">
+                <h2 class="text-3xl font-bold mb-8 text-center text-purple-300">Teknik Becerilerim</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Java Kartı -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-lg transform transition duration-300 hover:scale-105 hover:shadow-purple-500/20">
+                        <h3 class="text-2xl font-bold mb-2">Java</h3>
+                        <p class="text-gray-400">Sunucu taraflı güçlü uygulamalar ve kurumsal çözümler için.</p>
+                    </div>
+                    <!-- JavaScript Kartı -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-lg transform transition duration-300 hover:scale-105 hover:shadow-purple-500/20">
+                        <h3 class="text-2xl font-bold mb-2">JavaScript</h3>
+                        <p class="text-gray-400">Web'e hayat veren, dinamik ve interaktif deneyimler için.</p>
+                    </div>
+                    <!-- Python Kartı -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-lg transform transition duration-300 hover:scale-105 hover:shadow-purple-500/20">
+                        <h3 class="text-2xl font-bold mb-2">Python</h3>
+                        <p class="text-gray-400">Veri analizi, otomasyon ve hızlı prototipleme için ideal.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Hobiler Bölümü -->
+            <section class="mb-16">
+                <h2 class="text-3xl font-bold mb-8 text-center text-purple-300">Hobilerim</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Futbol -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-bold mb-2">Futbol Oynamak</h3>
+                        <p class="text-gray-400">Hem sahada hem de ekranda tam bir strateji ve takım oyunu.</p>
+                    </div>
+                    <!-- Bilgisayar -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-bold mb-2">Bilgisayar Donanımı</h3>
+                        <p class="text-gray-400">Kodun çalıştığı makinelere hükmetmek ve en iyi performansı almak.</p>
+                    </div>
+                    <!-- Oyun -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-bold mb-2">Oyun Oynamak</h3>
+                        <p class="text-gray-400">Farklı dünyaları keşfetmek ve rekabetin tadını çıkarmak.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sosyal Medya Bölümü -->
+            <section>
+                <h2 class="text-3xl font-bold mb-8 text-center text-purple-300">Bana Ulaşın</h2>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <!-- Buradaki 'https://outlook.com/kaankaya4590@outlook.com' kısımlarını kendi linklerinle değiştirmelisin -->
+                    <a href="https://instagram.com/efe.kati_" target="_blank" class="bg-purple-600 text-white font-medium py-3 px-6 rounded-lg shadow-lg transform transition duration-300 hover:bg-purple-700 hover:scale-105">
+                        Mail
+                    </a>
+                    <a href="https://instagram.com/efe.kati_" target="_blank" class="bg-purple-600 text-white font-medium py-3 px-6 rounded-lg shadow-lg transform transition duration-300 hover:bg-purple-700 hover:scale-105">
+                        Instagram
+                    </a>
+                    <a href="https://github.com/RhantaDv" target="_blank" class="bg-purple-600 text-white font-medium py-3 px-6 rounded-lg shadow-lg transform transition duration-300 hover:bg-purple-700 hover:scale-105">
+                        GitHub
+                    </a>
+                    <a href="https://www.youtube.com/@Rhanta" target="_blank" class="bg-purple-600 text-white font-medium py-3 px-6 rounded-lg shadow-lg transform transition duration-300 hover:bg-purple-700 hover:scale-105">
+                        Youtube
+                    </a>
+                    <a href="https://discord.gg/KGzs5f3p" target="_blank" class="bg-purple-600 text-white font-medium py-3 px-6 rounded-lg shadow-lg transform transition duration-300 hover:bg-purple-700 hover:scale-105">
+                        Discord
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 mt-20 border-t border-gray-700 pt-8">
+            <p>&copy; 2025 Rhantaa. Tüm hakları saklıdır.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
